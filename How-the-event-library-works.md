@@ -3,8 +3,8 @@ This file contains the code for working with events. There is one object literal
 
 **code*:
 [`addEventListener method`](https://www.w3schools.com/jsref/met_document_addeventlistener.asp)
-[`<title></title>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title)
-[`<link rel="stylesheet" href="style.css">`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link)
+[`window.event property`](https://developer.mozilla.org/en-US/docs/Web/API/Event)
+[`event.returnValue`](https://developer.mozilla.org/en-US/docs/Web/API/Event/returnValue)
 [`<script></script>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script)
 [`disabled`](https://www.w3schools.com/tags/att_input_disabled.asp)
 ***
@@ -18,4 +18,4 @@ The attach method accepts three parameters. The first parameter will be the node
 Similar to the attach method, this method accepts three parameters. This method will check for the removeEventListener and the detachEvent. Just like the attachEvent the detach event requires "on" be placed at the start of the eventName. The rest of the code runs the same as the attach method by calling the methods and passing in the eventName and handler arguments.
 
 ## preventDefault method
-The prevent default method cancels the default action of an event. This method accept one parameter which contains the event object that is created when an event occurs. This object contains the `preventDefault method` that can be used to prevent the default action from happening. 
+The prevent default method cancels the default action of an event. This method accepts one parameter which contains the event object that is created when an event occurs. This object contains the `preventDefault method` that can be used to prevent the default action from happening. This method will store the event parameter if the browser is DOM compliant or it will store the `window.event property` if the event parameter is null. Next, it will use an if statement to check if the e variable has the preventDefault method, if it does it will call the method. If the method is not found then the else clause sets the `returnValue property` of the global event object to false which will cancel the event.
