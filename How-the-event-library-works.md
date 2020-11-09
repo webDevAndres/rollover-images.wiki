@@ -5,8 +5,6 @@ This file contains the code for working with events. There is one object literal
 [`addEventListener method`](https://www.w3schools.com/jsref/met_document_addeventlistener.asp)
 [`window.event property`](https://developer.mozilla.org/en-US/docs/Web/API/Event)
 [`event.returnValue`](https://developer.mozilla.org/en-US/docs/Web/API/Event/returnValue)
-[`<script></script>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script)
-[`disabled`](https://www.w3schools.com/tags/att_input_disabled.asp)
 ***
 ## evt object
 The evt object contains three methods named attach, detach and preventDefault. Each of these methods can be accessed by using object dot notation.
