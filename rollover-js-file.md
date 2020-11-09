@@ -4,7 +4,6 @@ This file is the main file for the application.
 **code*:
 [`new Image() object`](https://www.w3schools.com/jsref/dom_obj_image.asp)
 [`window.event property`](https://developer.mozilla.org/en-US/docs/Web/API/Event)
-[`event.returnValue`](https://developer.mozilla.org/en-US/docs/Web/API/Event/returnValue)
 ***
 ## $ function expression
 This function accepts a parameter that contains the name of an id. This function will use the document.getElementById() method to reference the element/object with that id attribute and return the element/object.
